@@ -18,8 +18,15 @@ class AppTheme {
       ),
       fontFamily: 'Roboto', // Default modern font type
       textTheme: const TextTheme(
-        displayLarge: TextStyle(color: Colors.white, fontWeight: FontWeight.bold, letterSpacing: 1.5),
-        displayMedium: TextStyle(color: Colors.white, fontWeight: FontWeight.bold),
+        displayLarge: TextStyle(
+          color: Colors.white,
+          fontWeight: FontWeight.bold,
+          letterSpacing: 1.5,
+        ),
+        displayMedium: TextStyle(
+          color: Colors.white,
+          fontWeight: FontWeight.bold,
+        ),
         bodyLarge: TextStyle(color: Colors.white70),
         bodyMedium: TextStyle(color: Colors.white60),
       ),
